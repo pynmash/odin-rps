@@ -20,7 +20,6 @@ function getWinner(player, computer) {
     ["rock", "scissors"],
   ];
   let choices = [player, computer];
-  console.log(choices);
   if (playerChoice === computerChoice) {
     console.log("DRAW!");
   } else if (
