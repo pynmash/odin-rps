@@ -33,10 +33,12 @@ function getWinner(player, computer) {
   }
 }
 
-computerChoice = getComputerChoice();
-console.log(computerChoice);
-playerChoice = getPlayerChoice();
-console.log(playerChoice);
-getWinner(playerChoice, computerChoice);
+function round() {
+  computerChoice = getComputerChoice();
+  console.log(computerChoice);
+  playerChoice = getPlayerChoice();
+  console.log(playerChoice);
+  getWinner(playerChoice, computerChoice);
+}
 
 
