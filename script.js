@@ -5,5 +5,14 @@ function getComputerChoice() {
   return computer_choice;
 }
 
+function getPlayerChoice() {
+  let input = null;
+  while (!choices.includes(input))
+    input = prompt("Rock, Paper or Scissors?").toLowerCase();
+  return input;
+}
+
 computerChoice = getComputerChoice();
 console.log(computerChoice);
+playerChoice = getPlayerChoice();
+console.log(playerChoice);
