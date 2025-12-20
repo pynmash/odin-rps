@@ -1,5 +1,6 @@
 const choices = ["rock", "paper", "scissors"];
-
+let playerScore = 0;
+let computerScore = 0;
 
 function getComputerChoice() {
   computer_choice = choices[Math.floor(Math.random() * choices.length)];
@@ -28,17 +29,32 @@ function getWinner(player, computer) {
     choices == winningPairs[2]
   ) {
     console.log("WINNER!");
+    playerScore++;
   } else {
     console.log("YOU LOSE!");
+    computerScore++;
   }
 }
 
-function round() {
+function playRound() {
   computerChoice = getComputerChoice();
   console.log(computerChoice);
   playerChoice = getPlayerChoice();
   console.log(playerChoice);
+  console.log(`Player: ${playerChoice} | Computer: ${computerChoice}`);
   getWinner(playerChoice, computerChoice);
 }
 
+function main() {
+  const rounds = 5;
+  let round = 1;
 
+  while (round <= rounds) {
+    console.log(`Round: ${round}/${rounds}`);
+    playRound();
+    console.log(`SCORES\nPlayer: ${playerScore}\nComputer: ${computerScore}`);
+    round++;
+  }
+}
+
+main();
