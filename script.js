@@ -15,18 +15,12 @@ function getPlayerChoice() {
 }
 
 function getWinner(player, computer) {
-  const winningPairs = [
-    ["paper", "rock"],
-    ["scissors", "paper"],
-    ["rock", "scissors"],
-  ];
-  let choices = [player, computer];
   if (playerChoice === computerChoice) {
     console.log("DRAW!");
   } else if (
-    choices == winningPairs[0] ||
-    winningPairs[1] ||
-    choices == winningPairs[2]
+    (player == "paper" && computer == "rock") ||
+    (player == "scissors" && computer == "paper") ||
+    (player == "rock" && computer == "scissors")
   ) {
     console.log("WINNER!");
     playerScore++;
